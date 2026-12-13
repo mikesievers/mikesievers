@@ -8,6 +8,6 @@ Last finished is a Lox Interpreter implementation as a [Codecrafters](https://co
 
 - https://github.com/mikesievers/codecrafters-interpreter-rust
 
-Current work in progress is the Codecrafters Kafka implementation:
+Current work in progress is the Codecrafters Kafka implementation (and a beta challenge for GPT2 tokenizer rebuild, not linked):
 
 - https://github.com/mikesievers/codecrafters-kafka-rust
